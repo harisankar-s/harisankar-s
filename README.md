@@ -28,7 +28,7 @@ Currently at **Thoughtworks**, architecting data platforms for global retail and
 
 I run **[BrainByte](https://harisankarsivankutty.in/)**, a practical AI newsletter for people learning, proving and building with AI.
 
-| | |
+| Resource | What you get |
 |---|---|
 | **[Exam guides](https://harisankarsivankutty.in/guides/)** | Free study guides for Claude Certified Architect (Foundations and Professional), Claude Certified Developer (Foundations) and Google Cloud Professional Cloud Architect, with lessons, exam traps and practice questions. |
 | **[How-tos](https://harisankarsivankutty.in/resources/)** | Short, prompt-ready guides on Claude, Claude Code, AI video and picking the right model. |
