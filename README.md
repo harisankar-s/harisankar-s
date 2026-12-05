@@ -4,7 +4,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=firefox&logoColor=00F5D4)](https://harisankarsivankutty.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjMDBGNUQ0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAwOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwMDktOC44MVYxMS43N0E4LjkzIDguOTMgMCAwMDExNiAzek0zOS4xNyAxMDdIMjEuMDZWNDguNzNoMTguMTF6bS05LTY2LjIxYTEwLjUgMTAuNSAwIDExMTAuNDktMTAuNSAxMC41IDEwLjUgMCAwMS0xMC41NCAxMC40OHpNMTA3IDEwN0g4OC44OVY3OC42NWMwLTYuNzUtLjEyLTE1LjQ0LTkuNDEtMTUuNDRzLTEwLjg3IDcuMzYtMTAuODcgMTVWMTA3SDUwLjUzVjQ4LjczaDE3LjM2djhoLjI0YzIuNDItNC41OCA4LjMyLTkuNDEgMTcuMTMtOS40MUMxMDMuNiA0Ny4yOCAxMDcgNTkuMzUgMTA3IDc1eiIvPjwvc3ZnPg==)](https://www.linkedin.com/in/harisankarsivankutty/)
-[![Blog](https://img.shields.io/badge/Blog-0d1117?style=flat-square&logo=hashnode&logoColor=00F5D4)](https://blog.harisankarsivankutty.in/)
+[![Substack](https://img.shields.io/badge/Substack-0d1117?style=flat-square&logo=substack&logoColor=00F5D4)](https://harisankarsivankutty.substack.com/)
 [![Medium](https://img.shields.io/badge/Medium-0d1117?style=flat-square&logo=medium&logoColor=00F5D4)](https://medium.com/@brainbytebyhari)
 [![Email](https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=00F5D4)](mailto:harisankar.sivankutty@gmail.com)
 [![Advisory](https://img.shields.io/badge/Advisory_call-0d1117?style=flat-square&logo=googlemeet&logoColor=00F5D4)](https://topmate.io/harisankar_sivankutty)
@@ -51,5 +51,5 @@ I run **[BrainByte](https://harisankarsivankutty.in/)**, a practical AI newslett
 
 ### Writing
 
-I write about data platform design and applied GenAI at [blog.harisankarsivankutty.in](https://blog.harisankarsivankutty.in/) and on [Medium](https://medium.com/@brainbytebyhari).
+I write about data platform design and applied GenAI in **[BrainByte on Substack](https://harisankarsivankutty.substack.com/)**, a free newsletter, and on [Medium](https://medium.com/@brainbytebyhari).
 
