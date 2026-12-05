@@ -7,7 +7,6 @@
 [![Substack](https://img.shields.io/badge/Substack-0d1117?style=flat-square&logo=substack&logoColor=00F5D4)](https://harisankarsivankutty.substack.com/)
 [![Medium](https://img.shields.io/badge/Medium-0d1117?style=flat-square&logo=medium&logoColor=00F5D4)](https://medium.com/@brainbytebyhari)
 [![Email](https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=00F5D4)](mailto:harisankar.sivankutty@gmail.com)
-[![Advisory](https://img.shields.io/badge/Advisory_call-0d1117?style=flat-square&logo=googlemeet&logoColor=00F5D4)](https://topmate.io/harisankar_sivankutty)
 
 </div>
 
