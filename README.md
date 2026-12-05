@@ -18,6 +18,8 @@ I build data platforms and the AI systems that run on top of them. Pipelines, mo
 
 🏅 **Anthropic Claude Certified Architect, Professional and Foundations** · Google Cloud Professional Data Engineer
 
+I share what I learn as free exam guides and Claude how-tos on [my site](https://harisankarsivankutty.in) and in [BrainByte](https://harisankarsivankutty.substack.com), a free newsletter.
+
 ---
 
 ### 🛠️ Things I've built (fork them, break them, open issues)
@@ -37,10 +39,3 @@ I build data platforms and the AI systems that run on top of them. Pipelines, mo
 - **AI on real data:** RAG, retrieval and vector store design, agents that need governed inputs, LoRA / QLoRA fine-tuning
 - **Data quality:** validation frameworks, contract-driven pipelines, observability across messy sources
 - **Delivery:** infra as code, containers, CI/CD on AWS, Azure and GCP
-
----
-
-### 🌐 Elsewhere
-
-- **[harisankarsivankutty.in](https://harisankarsivankutty.in)**: free exam guides (Claude Certified Architect, Claude Certified Developer, GCP), short Claude and Claude Code how-tos, and long-form write-ups on data platform design
-- **[BrainByte](https://harisankarsivankutty.substack.com)**: free newsletter. One practical AI idea every few days, plus what I'm learning on real data projects
