@@ -13,43 +13,42 @@
 
 ---
 
-I design enterprise data platforms and the agentic systems that run on top of them. Over 10+ years across telecom, IoT, agritech, retail and e-commerce, my work has centred on one problem: turning fragmented operational data into governed, reliable foundations that analytics and AI can be trusted on.
+I build data platforms and the AI systems that run on top of them. Pipelines, models, retrieval, agents: the parts that break in production, and the trade-offs behind fixing them.
 
-Currently at **Thoughtworks**, architecting data platforms for global retail and e-commerce clients. Based in Hyderabad / Bengaluru. Open to remote engagements and advisory work.
+10+ years shipping data systems across telecom, IoT, agritech and e-commerce. Right now I'm at **Thoughtworks**, building BigQuery ↔ Snowflake pipelines and Data Vault dbt models for a large European retailer.
 
-### Featured Projects
+🏅 **Anthropic Claude Certified Architect, Professional and Foundations** · Google Cloud Professional Data Engineer
 
-| Project | What it does |
+```yaml
+day_job:   BigQuery, Snowflake, dbt (Data Vault 2.0), Airflow, Python, SQL
+ai_stack:  Claude / Claude Code, LangChain, LangGraph, pgvector, Pinecone, FastAPI
+platform:  GCP, AWS, Azure, Docker, Terraform, GitHub Actions, Netlify
+currently: agentic tooling on top of governed data
+```
+
+---
+
+### 🛠️ Things I've built (fork them, break them, open issues)
+
+| Repo | What it does |
 |---|---|
-| [**portfolio-starter-freshers**](https://github.com/harisankar-s/portfolio-starter-freshers) | Free one-page portfolio template for students and freshers. Edit one JSON file and deploy to Netlify in about 15 minutes. Eleventy, light/dark mode, SEO built in. |
-| [**brainbyte-youtube**](https://github.com/harisankar-s/brainbyte-youtube) | Claude skills that take a YouTube video from idea to finished upload: finding what works in your niche, scripting, titles and thumbnails, rough-cut editing, and chapters and captions. |
+| [portfolio-starter-freshers](https://github.com/harisankar-s/portfolio-starter-freshers) | One-page portfolio template for students and freshers. Edit one JSON file, deploy to Netlify in ~15 min. Eleventy, light/dark mode, SEO built in. |
+| [brainbyte-youtube](https://github.com/harisankar-s/brainbyte-youtube) | Claude skills that take a YouTube video from idea to upload: niche research, scripting, titles and thumbnails, rough-cut editing, chapters and captions. |
 
-### Free Resources
+**On the bench:** an "ask your data platform" assistant for data teams that answers questions about dbt lineage, ownership and incidents. The repo goes public once it's done.
 
-I run **[BrainByte](https://harisankarsivankutty.in/)**, a practical AI newsletter for people learning, proving and building with AI.
+---
 
-| Resource | What you get |
-|---|---|
-| **[Exam guides](https://harisankarsivankutty.in/guides/)** | Free study guides for Claude Certified Architect (Foundations and Professional), Claude Certified Developer (Foundations) and Google Cloud Professional Cloud Architect, with lessons, exam traps and practice questions. |
-| **[How-tos](https://harisankarsivankutty.in/resources/)** | Short, prompt-ready guides on Claude, Claude Code, AI video and picking the right model. |
-| **[Newsletter](https://harisankarsivankutty.in/newsletter/)** | One useful AI idea in your inbox every few days. Free. |
+### 🧠 What I work on
 
-### Areas of Practice
+- **Data platforms:** warehouse and lakehouse design, batch + streaming ingestion, Data Vault modelling, moving data between warehouses
+- **AI on real data:** RAG, retrieval and vector store design, agents that need governed inputs, LoRA / QLoRA fine-tuning
+- **Data quality:** validation frameworks, contract-driven pipelines, observability across messy sources
+- **Delivery:** infra as code, containers, CI/CD on AWS, Azure and GCP
 
-| Domain | Scope |
-|---|---|
-| **Data Platform Architecture** | Lakehouse and warehouse design, batch + streaming ingestion, Data Vault modeling, cross-warehouse interoperability |
-| **Production GenAI** | RAG architectures, agentic AI on governed data, retrieval and vector store design, LLM fine-tuning (LoRA / QLoRA) |
-| **Data Quality & Governance** | Validation frameworks, contract-driven pipelines, observability across heterogeneous sources |
-| **Cloud-Native Delivery** | Platform design on AWS, Azure and GCP; infrastructure as code; containerised workloads |
+---
 
-### Certifications
+### 🌐 Elsewhere
 
-- Anthropic — Claude Certified Architect, Professional (2026)
-- Anthropic — Claude Certified Architect, Foundations (2026)
-- Google Cloud — Professional Data Engineer (2025)
-
-### Writing
-
-I write about data platform design and applied GenAI in **[BrainByte on Substack](https://harisankarsivankutty.substack.com/)**, a free newsletter, and on [Medium](https://medium.com/@brainbytebyhari).
-
+- **[harisankarsivankutty.in](https://harisankarsivankutty.in)**: free exam guides (Claude Certified Architect, Claude Certified Developer, GCP), short Claude and Claude Code how-tos, and long-form write-ups on data platform design
+- **[BrainByte](https://harisankarsivankutty.substack.com)**: free newsletter. One practical AI idea every few days, plus what I'm learning on real data projects
